@@ -1,0 +1,307 @@
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\appsettings.Development.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\appsettings.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Day_02.staticwebassets.endpoints.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Day_02.exe
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Day_02.deps.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Day_02.runtimeconfig.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Day_02.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Day_02.pdb
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\AutoMapper.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Azure.Core.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Azure.Identity.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Humanizer.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.ClientModel.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.CodeDom.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Memory.Data.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.csproj.AssemblyReference.cache
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.GeneratedMSBuildEditorConfig.editorconfig
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.AssemblyInfoInputs.cache
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.AssemblyInfo.cs
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.csproj.CoreCompileInputs.cache
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.MvcApplicationPartsAssemblyInfo.cs
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.MvcApplicationPartsAssemblyInfo.cache
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\scopedcss\bundle\Day_02.styles.css
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\staticwebassets.build.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\staticwebassets.development.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.csproj.Up2Date
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\refint\Day_02.dll
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.pdb
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\Day_02.genruntimeconfig.cache
+D:\studying\ITI\20- Angular\Lab_03\API\Day_02\obj\Debug\net8.0\ref\Day_02.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\appsettings.Development.json
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\appsettings.json
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Day_02.staticwebassets.endpoints.json
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Day_02.exe
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Day_02.deps.json
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Day_02.runtimeconfig.json
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Day_02.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Day_02.pdb
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\AutoMapper.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Azure.Core.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Azure.Identity.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Humanizer.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.ClientModel.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.CodeDom.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Memory.Data.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.csproj.AssemblyReference.cache
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.AssemblyInfoInputs.cache
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.AssemblyInfo.cs
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.csproj.CoreCompileInputs.cache
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.MvcApplicationPartsAssemblyInfo.cs
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.MvcApplicationPartsAssemblyInfo.cache
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.sourcelink.json
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\scopedcss\bundle\Day_02.styles.css
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\staticwebassets.build.json
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\staticwebassets.development.json
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.csproj.Up2Date
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\refint\Day_02.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.pdb
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\Day_02.genruntimeconfig.cache
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\ref\Day_02.dll
+D:\ITISystemAPI\ITI-System_API\Day_02\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
